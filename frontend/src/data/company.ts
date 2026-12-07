@@ -17,20 +17,6 @@ export const company = {
 };
 export const products = [
   {
-    id: "pulse",
-    label: "PULSE / REVERSE",
-    title: "파형으로 제어하는 표면 품질",
-    short: "Pulse · Reverse 정류기",
-    image: "pulse-rectifier",
-    description:
-      "표면처리 공정의 요구에 맞춰 Pulse와 Pulse Reverse 파형, 운전 조건과 제어 방식을 협의합니다.",
-    features: [
-      "Pulse · Pulse Reverse 출력",
-      "공정별 파형·주파수 사양 협의",
-      "설비 조건에 따른 병렬 운전",
-    ],
-  },
-  {
     id: "dc",
     label: "DC / IGBT",
     title: "안정적인 공정을 위한 DC 전원",
@@ -42,6 +28,20 @@ export const products = [
       "Rack · Vertical · Stand 구성",
       "전류·전압 및 통전시간 제어",
       "메모리 운전 및 외부제어 연계",
+    ],
+  },
+  {
+    id: "pulse",
+    label: "PULSE / REVERSE",
+    title: "파형으로 제어하는 표면 품질",
+    short: "Pulse · Reverse 정류기",
+    image: "pulse-rectifier",
+    description:
+      "표면처리 공정의 요구에 맞춰 Pulse와 Pulse Reverse 파형, 운전 조건과 제어 방식을 협의합니다.",
+    features: [
+      "Pulse · Pulse Reverse 출력",
+      "공정별 파형·주파수 사양 협의",
+      "설비 조건에 따른 병렬 운전",
     ],
   },
   {
